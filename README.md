@@ -15,8 +15,8 @@ Projeto web desenvolvido com Django para aproximar pacientes e médicos em um ú
 Clone o repositório e entre na pasta do projeto:
 
 ```bash
-git clone https://github.com/NicolasRaony06/healing_telemedicina_django_python.git
-cd healing_telemedicina_django_python
+git clone https://github.com/NicolasRaony06/healing-telemedicina.git
+cd healing-telemedicina
 ```
 
 Crie e ative um ambiente virtual. No Windows, pelo PowerShell:
@@ -103,7 +103,7 @@ Substitua os trechos entre `< >` pelo identificador correspondente. O cadastro e
 ## Organização do projeto
 
 ```text
-healing_telemedicina_django_python/
+healing-telemedicina/
 ├── healing/                 # Configurações, rotas principais e entrada WSGI/ASGI
 ├── usuarios/                # Cadastro, login e logout com o usuário padrão do Django
 │   ├── migrations/
